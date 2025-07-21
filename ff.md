@@ -9,6 +9,10 @@ ff
 > Это цитата.
 > Может занимать несколько строк.
 
+[![текст](https://github.com/ikatyang/emoji-cheat-sheet/workflows/Up%20to%20Date/badge.svg)](https://github.com/ikatyang/emoji-cheat-sheet/actions?query=workflow%3A%22Up+to+Date%22)
+
+This cheat sheet is automatically generated from [GitHub Emoji API](https://api.githu
+
 ---
 
 `alert(123);`
