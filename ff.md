@@ -7,7 +7,17 @@ ff
 🦖 🤙 
 
 > Это цитата.
-> Может занимать несколько строк.
+> 1. Может занимать несколько строк.
+> 2. ...
+> - 3
+> - - 33
+> - - - 333
+> - - - - 3333
+> - - - - - 33333
+> - - - - - - 333333
+> 3. ![cat](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNAT9WjHm_T98UhOMSYMJg_lLc-lbSwrQvFA&s)
+***
+ 
 
 [![текст](https://github.com/ikatyang/emoji-cheat-sheet/workflows/Up%20to%20Date/badge.svg)](https://github.com/ikatyang/emoji-cheat-sheet/actions?query=workflow%3A%22Up+to+Date%22)
 
