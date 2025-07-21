@@ -26,7 +26,7 @@ Here is a simple footnote[^1].
 
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
-> 2 line
+> \n2 line
 
 > [!TIP]
 > Helpful advice for doing things better or more easily.
