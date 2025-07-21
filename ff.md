@@ -15,8 +15,8 @@ ff
 > - - - - 3333
 > - - - - - 33333
 > - - - - - - 333333
-> 3. ![cat](https://i.pinimg.com/originals/f2/fe/e1/f2fee18928e2a527a800fe311ba4a955.gif){.image25percent}
-> <img src="https://i.pinimg.com/originals/f2/fe/e1/f2fee18928e2a527a800fe311ba4a955.gif">
+> 3. ![cat](https://i.pinimg.com/originals/f2/fe/e1/f2fee18928e2a527a800fe311ba4a955.gif)
+> <img src="https://i.pinimg.com/originals/f2/fe/e1/f2fee18928e2a527a800fe311ba4a955.gif" height="50px" width="50px">
 ***
  
 
